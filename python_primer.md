@@ -60,6 +60,40 @@
     * set and frozenset
     * dict 
 
+## Expressions, Operators, Precedense
+* Logical Operators
+* Equality Operators
+* Comparison Operators
+* Arithmetic Operators
+* Bitwise Operators
+* Sequence Operators
+* Operators for sets and Dicionaries
+* Extended Assignment Operators
+### Compound Expressions and Operator Precedence
 
+## Control Flow
+### Conditionals
+### Loops
 
+## Functions
+### Information Passing
+### Python's Built-in Functions
 
+## Simple Input and Output
+### Console Input and Output
+### Files
+
+## Exception Handling
+### Raising and Exception
+### Catching an Exception
+
+## Iterators and Generators
+
+## Additional Python Conveniences
+### Conditional Expressions
+### Comprehension Syntax
+### Packing and Unpacking of Sequences
+
+## Scopes and Namespaces
+
+## Modules and the Import Statement
