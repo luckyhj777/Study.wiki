@@ -25,7 +25,6 @@
 ### Identifiers, Objects, and the Assignment Statement
 * 파이썬은 객체지향 언어이고, class가 모든 데이터 타입의 기초 형식이다.
 * 파이썬의 객체 모델의 핵심적 측면을 설명하고, 파이썬의 빌트인 클래스들을 소개한다.(int class, float class, str class)
-### Creating and Using Objects
 * 가장 중요한 파이썬 명령어는 "assignment statement"이다. (ex> temperature = 98.6)
 * temperature : 식별자, equal sign의 오른쪽에 표현된 object(이 경우, 값 98.6을 갖는 부동소수점 객체와 결합)
 * temperature 식별자는 값 98.6을 갖는 실수 클래스의 인스턴스를 참조
@@ -40,8 +39,27 @@
     * 식별자는 명시적인 타입정의가 없지만, 참조하는 객체는 정의된 타입이 있다.
     * 프로그래머는 존재하는 객체에 두번째 식별자를 할당하여 "alias"를 설정할 수 있다.(ex> original = temperature)
 
+### Creating and Using Objects
+* Instantiation
+    * class의 새로운 인스턴스 만드는 것
+    * 일반적으로 오브젝트의 인스턴스화는 클래스의 생성자 호출 (ex> w = Widget())
+    * 많은 빌트인 클래스들은 새로운 인스턴스를 설계하는데 literal form을 지원한다.
+* Calling Methods
+    * 파이썬의 클래스들은 하나 이상의 method들을 정의할 수 있다.(member function) 이는 dot(".") 연산자를 이용하여 호출된다. ex> 파이썬의 리스트 클래스는 sort라는 method를 가지고 있고, data.sort()와 같은 문법으로 호출된다.
+    * 또한 (".")연산자를 이용하여 다른 연산의 즉각적인 결과의 method를 호출할 수 있다. ex> response가 string 인스턴스일 때, response.lower().startswith('y') 
+    * accessors : 오브젝트의 상태 정보를 반환. 오브젝트의 상태를 변경하지 않음. mutators(update methods) : 오브젝트의 상태를 바꿈. ex> list class의 sort method
 
 ### Python’s Built-In Classes
+* immutable : bool, int, float, tuple, str, frozenset
+* mutable : list, set, dict
+* 각 class 설명
+    * bool
+    * int
+    * float
+    * sequence types : list, tuple, str
+    * set and frozenset
+    * dict 
+
 
 
 
