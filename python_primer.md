@@ -84,7 +84,10 @@
 ### Files
 
 ## Exception Handling
+* Exception은 프로그램 실행동안, 발생한 기대하지 않은 이벤트이다.
+* 파이썬에서 Exceptions(Errors)는 코드에 의해 raised(또는 thrown)되는 오브젝트들이다.
 ### Raising and Exception
+
 ### Catching an Exception
 
 ## Iterators and Generators
@@ -96,4 +99,5 @@
 
 ## Scopes and Namespaces
 
-## Modules and the Import Statement
+## Modules and the Import Statement 
+### Exisiting Modules
