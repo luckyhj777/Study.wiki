@@ -3,8 +3,11 @@
 * 각각의 object는 클래스의 인스턴스
 ### Object-Oriented Design Goals
 * Robustness
+    * ex> 양의 정수를 기대하는 프로그램에서 음의 정수가 인풋으로 들어왔을 때, 이로부터 잘 회복될 수 있어야 한다.
 * Adaptablility
+    * 다른 하드웨어나 os에서 최소한의 변경으로 실행 가능. Portability와 관련.
 * Reusability
+    * 동일 코드가 다양한 응용프로그램의 다른 시스템 컴퍼넌트로 이용가능해야 한다.
 ### Object-Oriented Design Principles
 * Modularity
 * Abstraction
